@@ -25,12 +25,8 @@
     "generate-reports": "generate-reports"
   },
   "devDependencies": {
-    "@cucumber/pretty-formatter": "^3.3.0",
     "eslint": "^8.0.0",
     "eslint-config-prettier": "^8.0.0",
     "webship-js": "^2.0.0"
-  },
-  "resolutions": {
-    "@cucumber/pretty-formatter": "^3.3"
   }
 }
